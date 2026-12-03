@@ -10,6 +10,10 @@ Download **Aura-Island-Setup-VERSION.exe**, run the installer, and launch **Aura
 
 Requires **Windows 10/11 x64**. You do not need Node.js, npm, or a GitHub account to install the app. Current builds are unsigned; Windows may display an unknown-publisher notice.
 
+![Aura Island demo](https://raw.githubusercontent.com/garv2345/aura-island/main/docs/media/aura-demo.gif)
+
+*App-only demo with illustrative music and activity data.*
+
 ## Highlights
 
 - **Music preview:** see the song and artist, hover for playback controls, and open the full player for lyrics.
@@ -45,7 +49,7 @@ Each person uses their own settings and account sign-in. Notes, agenda, and sett
 
 ## About this repository
 
-This repository hosts Windows installers and update files. Application source is maintained in a separate private repository. Packaged Electron application code is inspectable.
+This repository hosts Windows installers and update files. Application source, documentation, and feedback are available in the [public Aura Island repository](https://github.com/garv2345/aura-island). If Aura is useful to you, consider starring the source repository.
 
 Release assets include the setup executable, its blockmap, **latest.yml** update metadata, and **SHA256SUMS.txt** checksums. Share the [latest release link](https://github.com/garv2345/aura-island-releases/releases/latest) with friends so they can always find the current installer.
 
